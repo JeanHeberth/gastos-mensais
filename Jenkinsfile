@@ -199,6 +199,7 @@ pipeline {
             echo 'Pipeline concluído.'
         }
 
+
         success {
             echo 'Todos os stages executados com sucesso!'
         }
